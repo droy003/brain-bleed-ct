@@ -1,0 +1,11 @@
+data/
+outputs/
+*.dcm
+*.csv
+*.pt
+*.pth
+*.zip
+kaggle.json
+__pycache__/
+.ipynb_checkpoints/
+.venv/
